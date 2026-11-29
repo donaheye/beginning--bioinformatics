@@ -119,4 +119,12 @@ Tool: gemini flash 3.5
 prompt: Explain this error: name 'metrics' is not defined
 Verification that it was correct before committing: I looked at the old colab to see if we had imported metrics from sklearn.
 
+11/19/26 
+Tool: Gemini Flash 3.5 
+Puropose: Figure out how to fix the code I wrote to display the random forest classifer data in a confusion matrix. 
+Prompt: How do I make my confusion matrix to graphically show the results I got for a random forest classifier
+Validation before committing changes: I looked at examples of code for confusion matrices on scikit learn to understand what the code was doing and how it functioned differently than what I had wrote. 
+
+
+
 
